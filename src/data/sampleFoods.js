@@ -1,0 +1,8 @@
+export const sampleFoods = [
+  { _id: "sample-1", name: "Avocado toast", category: "Breakfast", image: "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=900", servingSize: 1, servingUnit: "slice", calories: 245, protein: 7, carbs: 25, fats: 13, fiber: 8, foodType: "Vegetarian" },
+  { _id: "sample-2", name: "Berry yoghurt bowl", category: "Breakfast", image: "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=900", servingSize: 150, servingUnit: "g", calories: 180, protein: 11, carbs: 24, fats: 5, fiber: 4, foodType: "Vegetarian" },
+  { _id: "sample-3", name: "Garden grain bowl", category: "Lunch", image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900", servingSize: 1, servingUnit: "bowl", calories: 390, protein: 14, carbs: 52, fats: 14, fiber: 10, foodType: "Vegetarian" },
+  { _id: "sample-4", name: "Green smoothie", category: "Drinks", image: "https://images.unsplash.com/photo-1536935338788846bb9981813?w=900", servingSize: 250, servingUnit: "ml", calories: 145, protein: 5, carbs: 28, fats: 2, fiber: 6, foodType: "Vegetarian" },
+  { _id: "sample-5", name: "Citrus quinoa salad", category: "Lunch", image: "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=900", servingSize: 1, servingUnit: "plate", calories: 320, protein: 12, carbs: 43, fats: 10, fiber: 7, foodType: "Vegan" },
+  { _id: "sample-6", name: "Banana", category: "Fruits", image: "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=900", servingSize: 100, servingUnit: "g", calories: 89, protein: 1.1, carbs: 22.8, fats: 0.3, fiber: 2.6, foodType: "Vegetarian" }
+];
